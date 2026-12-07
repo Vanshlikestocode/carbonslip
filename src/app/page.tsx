@@ -1,11 +1,9 @@
-import Check from "./Check";
-import Hero from "./Hero";
+import Story from "./Story";
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <Check />
+      <Story />
       <section className="price" id="price" aria-labelledby="price-h">
         <div>
           <h2 id="price-h">Price</h2>

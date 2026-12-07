@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Big_Shoulders, Hanken_Grotesk } from "next/font/google";
+import { Hanken_Grotesk, Unbounded } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import "./story.css";
 
-const display = Big_Shoulders({ subsets: ["latin"], variable: "--font-display", weight: ["700", "800"], adjustFontFallback: false });
+const display = Unbounded({ subsets: ["latin"], variable: "--font-display", weight: ["500", "700"] });
 const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body" });
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   title: { default: "Carbonslip: should you pay for CBAM verification?", template: "%s | Carbonslip" },
   description: "For Indian fastener and forging exporters. See whether your real emissions beat the EU's CBAM default values before you hire a verifier.",
 };
-export const viewport: Viewport = { themeColor: "#ebcb5e" };
+export const viewport: Viewport = { themeColor: "#eab531" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

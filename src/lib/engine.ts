@@ -191,6 +191,11 @@ export function run(p: Plant): Result {
   return { ...base, savingLow, savingHigh, notes, verdict };
 }
 
+/** The tonnes a year at which the saving covers the bill. */
+export const breakEven = (saving: number, cost: number, tonnes: number) => (saving > 0 ? (cost / saving) * tonnes : Infinity);
+/** The answer if the plant sent `k` times as much to the EU. */
+export const verdictAt = (r: Result, k: number): Verdict => (r.verdict === "incomplete" ? "incomplete" : r.savingLow * k > r.costNet ? "pays" : r.savingHigh * k <= r.costNet ? "no" : "close");
+
 /** The whole plant re-run as if every bought tonne came with a mill's verified figures. */
 export function withMill(p: Plant, see: number, sefa: (cn: string) => number): Plant {
   return { ...p, families: p.families.map((f) => ({ ...f, steel: f.steel.map((l) => ({ ...l, source: "verified" as const, see, sefa: sefa(l.cn) })) })) };
