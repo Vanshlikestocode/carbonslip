@@ -1,5 +1,11 @@
 # Carbonslip
 
+**[Try it live](https://carbonslip.vercel.app)**: no sign-up needed.
+
+[![Carbonslip home page](docs/images/home.jpg)](https://carbonslip.vercel.app)
+
+![Carbonslip in use](docs/images/in-use.jpg)
+
 Should you pay a CBAM verifier? Carbonslip tells a small Indian fastener or forging exporter whether their real emissions beat the EU's default values, and what the gap is worth to their EU buyer. It's an estimate: not verified, and not for a CBAM declaration.
 
 - Enter or paste fuel, output and bought-in steel, or use the made-up demo plant.
